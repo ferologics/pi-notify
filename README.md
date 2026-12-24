@@ -19,6 +19,7 @@ A [Pi](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) extension 
 | Windows Terminal 1.26+ Preview | ✓       | OSC 777, opt-in                 |
 | Terminal.app                   | ✗       | —                               |
 | Alacritty                      | ✗       | —                               |
+| Zellij                         | ✓       | [docs](https://web.archive.org/web/20261114202119/https://zellij.dev/documentation/inbox-integrations.html) |
 
 † Pi reports its status to Rex (OSC 7501), and Rex's Program Activity settings turn that into notifications, so pi-notify sends none there (only the sound hook runs).
 
@@ -153,7 +154,7 @@ OSC = Operating System Command, part of ANSI escape sequences. Terminals use the
 ## Known Limitations
 
 - **tmux** works only with passthrough enabled (`set -g allow-passthrough on`).
-- **zellij/screen** are still unsupported for OSC notifications.
+- **screen** is still unsupported for OSC notifications.
 
 ## License
 
